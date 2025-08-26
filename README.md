@@ -85,7 +85,7 @@ This Power BI dashboard is a powerful tool for a holistic view of the business. 
 
 💻 Presentation
 
-Link
+Link: https://github.com/MahiAgarwal-K/Business-Insights-360/blob/main/Presentation.pdf
 
 📈 Live Dashboard
 
