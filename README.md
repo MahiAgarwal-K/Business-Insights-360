@@ -8,11 +8,17 @@ The dashboard is structured with a clear navigation pane on the left, allowing u
 📋 Contents
 
 Home View
+
 Finance View
+
 Sales View
+
 Marketing View
+
 Supply Chain View
+
 Executive View
+
 📈 Analysis & Interpretation
 
 Finance View
